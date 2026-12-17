@@ -30,7 +30,7 @@
               "artifact": {
                 "size": 2919,
                 "MD5": "8da7ccb9aee9ed49e64896c698eb4919",
-                "url": "https://beessu2459-coder.github.io/tntroom-pack/files/fabric/fabric-loader-0.16.10-1.21.1.json"
+                "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/fabric/fabric-loader-0.16.10-1.21.1.json"
               }
             },
             {
@@ -122,7 +122,7 @@
           "artifact": {
             "size": 13,
             "MD5": "4fe150c804f0512187c410334240e797",
-            "url": "https://beessu2459-coder.github.io/tntroom-pack/files/overrides/config/tntroom_test.txt",
+            "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/config/tntroom_test.txt",
             "path": "config/tntroom_test.txt"
           }
         }
