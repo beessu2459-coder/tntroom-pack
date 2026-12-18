@@ -173,7 +173,6 @@
           "type": "File",
           "artifact": {
             "size": 5418,
-            "MD5": "ddf153e933db35a05ee67c0a6ff07e31",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/options.txt",
             "path": "options.txt"
           }
@@ -227,7 +226,6 @@
           "type": "File",
           "artifact": {
             "size": 31,
-            "MD5": "670592b1394f12ab96d8432f14ac8dd9",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/config/iris-excluded.json",
             "path": "config/iris-excluded.json"
           }
@@ -238,7 +236,6 @@
           "type": "File",
           "artifact": {
             "size": 296,
-            "MD5": "a782d66547aa2fa1b816cc41e2aea5f5",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/config/iris.properties",
             "path": "config/iris.properties"
           }
@@ -249,7 +246,6 @@
           "type": "File",
           "artifact": {
             "size": 1513,
-            "MD5": "db57d63145cae2aa9d67e8b160151008",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/config/koreanpatch.json5",
             "path": "config/koreanpatch.json5"
           }
@@ -260,7 +256,6 @@
           "type": "File",
           "artifact": {
             "size": 427,
-            "MD5": "32aba320ec7dc5aa76a3d84257118a16",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/config/sodium-fingerprint.json",
             "path": "config/sodium-fingerprint.json"
           }
@@ -271,7 +266,6 @@
           "type": "File",
           "artifact": {
             "size": 258,
-            "MD5": "a5b6a84e034d60be869ae33f2dba4e2b",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/config/sodium-mixins.properties",
             "path": "config/sodium-mixins.properties"
           }
@@ -282,7 +276,6 @@
           "type": "File",
           "artifact": {
             "size": 775,
-            "MD5": "b1b309ea207f792db9c404830e930e70",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/config/sodium-options.json",
             "path": "config/sodium-options.json"
           }
@@ -293,7 +286,6 @@
           "type": "File",
           "artifact": {
             "size": 260,
-            "MD5": "da5643888c165e038145dd095297e0ec",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/config/fabric/indigo-renderer.properties",
             "path": "config/fabric/indigo-renderer.properties"
           }
