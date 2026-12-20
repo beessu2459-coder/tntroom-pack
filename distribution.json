@@ -4,11 +4,11 @@
   "servers": [
     {
       "id": "tntroom",
-      "name": "1219폭탄탈출방",
-      "description": "1219폭탄탈출방 1.0.0",
+      "name": "1220폭탄탈출방",
+      "description": "1220폭탄탈출방 1.0.0",
       "icon": "assets/images/SealCircle.png",
       "version": "1.0.0",
-      "address": "afwfwsgjfbnklegbgjvkswvnrfwq3iok4fbhgiq493wq.wgqvga3ubq4u933gq24q4v.gq3a4by9fubv4u9fbiaifvaqvu9g34hb9.acau.shihyeon.kr:30033",
+      "address": "158.247.235.10",
       "minecraftVersion": "1.21.11",
       "mainServer": true,
       "autoconnect": true,
@@ -29,7 +29,7 @@
               "type": "VersionManifest",
               "artifact": {
                 "size": 2925,
-                "MD5": "10fe2a54cceb9eb92cc7594b54b103c6",
+                "MD5": "091f1ab27eb97e3ddd0649bf971c189f",
                 "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/fabric/fabric-loader-0.19.5-1.21.11.json"
               }
             },
@@ -106,6 +106,36 @@
           ]
         },
         {
+          "id": "mrpack.mods:fabric-api-0.141.6_1.21.11:c98467cbba",
+          "name": "fabric-api-0.141.6+1.21.11",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2426039,
+            "MD5": "d16a96ba9b0797054a012cfb1f5fd6a8",
+            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar"
+          }
+        },
+        {
+          "id": "mrpack.mods:sodium-fabric-0.8.15-beta.1_mc1.21.11:5469cef6f5",
+          "name": "sodium-fabric-0.8.15-beta.1+mc1.21.11",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1914874,
+            "MD5": "4a13bf4eae9a4a87dec967217b58f09b",
+            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/RB7CDjTS/sodium-fabric-0.8.15-beta.1%2Bmc1.21.11.jar"
+          }
+        },
+        {
+          "id": "mrpack.mods:koreanpatch-fabric-1.9.6_mc1.21.11:be13dbcacc",
+          "name": "koreanpatch-fabric-1.9.6+mc1.21.11",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 716367,
+            "MD5": "aafe45adf49d5888efb061928c5449cc",
+            "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/XVQhHGk3/koreanpatch-fabric-1.9.6%2Bmc1.21.11.jar"
+          }
+        },
+        {
           "id": "mrpack.mods:iris-fabric-1.10.8_mc1.21.11:acfbe6d065",
           "name": "iris-fabric-1.10.8+mc1.21.11",
           "type": "FabricMod",
@@ -124,36 +154,6 @@
             "MD5": "d3344fcbaead234ddd9a45e18c05efd9",
             "url": "https://cdn.modrinth.com/data/Q1vvjJYV/versions/Y68yiql9/BSL_v10.1.8.zip",
             "path": "shaderpacks/BSL_v10.1.8.zip"
-          }
-        },
-        {
-          "id": "mrpack.mods:koreanpatch-fabric-1.9.6_mc1.21.11:be13dbcacc",
-          "name": "koreanpatch-fabric-1.9.6+mc1.21.11",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 716367,
-            "MD5": "aafe45adf49d5888efb061928c5449cc",
-            "url": "https://cdn.modrinth.com/data/qyulnpBL/versions/XVQhHGk3/koreanpatch-fabric-1.9.6%2Bmc1.21.11.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:sodium-fabric-0.8.15-beta.1_mc1.21.11:5469cef6f5",
-          "name": "sodium-fabric-0.8.15-beta.1+mc1.21.11",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1914874,
-            "MD5": "4a13bf4eae9a4a87dec967217b58f09b",
-            "url": "https://cdn.modrinth.com/data/AANobbMI/versions/RB7CDjTS/sodium-fabric-0.8.15-beta.1%2Bmc1.21.11.jar"
-          }
-        },
-        {
-          "id": "mrpack.mods:fabric-api-0.141.6_1.21.11:c98467cbba",
-          "name": "fabric-api-0.141.6+1.21.11",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 2426039,
-            "MD5": "d16a96ba9b0797054a012cfb1f5fd6a8",
-            "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6qAuTtLR/fabric-api-0.141.6%2B1.21.11.jar"
           }
         },
         {
@@ -182,8 +182,8 @@
           "name": "servers.dat",
           "type": "File",
           "artifact": {
-            "size": 186,
-            "MD5": "44db9f864a950b48bf8954d1a8c3d47e",
+            "size": 76,
+            "MD5": "eb83e16d6105960c377f135cd7d15d1a",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/servers.dat",
             "path": "servers.dat"
           }
@@ -193,8 +193,8 @@
           "name": "servers.dat_old",
           "type": "File",
           "artifact": {
-            "size": 186,
-            "MD5": "44db9f864a950b48bf8954d1a8c3d47e",
+            "size": 76,
+            "MD5": "eb83e16d6105960c377f135cd7d15d1a",
             "url": "https://raw.githubusercontent.com/beessu2459-coder/tntroom-pack/main/files/overrides/servers.dat_old",
             "path": "servers.dat_old"
           }
